@@ -1,1 +1,1 @@
-I like deep neural netz.
+I like deep neural nets.
